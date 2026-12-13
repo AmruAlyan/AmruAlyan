@@ -27,4 +27,4 @@ Git · GitHub Actions · Cloudflare (Pages, Workers, D1) · Docker · Linux
 RAG · embeddings and vector search · Claude API · Groq · LLM evaluation
 
 🌐 Arabic (native) · Hebrew (fluent) · English (professional)
-📫 [amrualyan.com](https://amrualyan.com) · [LinkedIn](https://linkedin.com/in/amru-alyan-b84038335) · amru.aliyan@gmail.com
+📫 [amrualyan.com](https://amrualyan.com) · [LinkedIn](https://linkedin.com/in/amrualyan) · amru.aliyan@gmail.com
