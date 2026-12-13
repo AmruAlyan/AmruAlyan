@@ -1,6 +1,6 @@
 ### Hi, I'm Amru 👋
 
-Software Engineer with a B.Sc. in Software Engineering (Azrieli College of Engineering Jerusalem, GPA 85.82), based in the Jerusalem area.
+Software Engineer with a B.Sc. in Software Engineering (Azrieli College of Engineering Jerusalem), based in the Jerusalem area.
 I build full-stack web apps with **Next.js, TypeScript and PostgreSQL (Supabase)**, mobile apps with **Flutter**, and I built a RAG chatbot: the AI twin on my portfolio.
 Open to Junior Software Engineer and Full-Stack roles.
 
