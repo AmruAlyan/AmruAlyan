@@ -2,7 +2,7 @@
 
 Software Engineer with a B.Sc. in Software Engineering (Azrieli College of Engineering Jerusalem), based in the Jerusalem area.
 I build full-stack web apps with **Next.js, TypeScript and PostgreSQL (Supabase)**, mobile apps with **Flutter**, and I built a RAG chatbot: the AI twin on my portfolio.
-Open to Junior Software Engineer and Full-Stack roles.
+Open to Software Engineer and Full-Stack roles.
 
 #### 🍪 Currently: [vandasweets.com](https://vandasweets.com)
 A live, Arabic, mobile-first ordering platform for Vanda Cookies & Sweets, an online cookie and sweets shop I co-founded with a partner who runs operations. I designed, built and run it end to end (the code is private, as it belongs to the business).
