@@ -11,7 +11,7 @@ A live, Arabic, mobile-first ordering platform for Vanda Cookies & Sweets, an on
 - **Backend:** schema evolved through 58 migrations, deny-by-default Row Level Security, server-side price validation, 3 Edge Functions (orders API, email notifications, finance sync to Google Sheets)
 - **Admin:** order search and filters, status history and audit trail, cash ledger, customer analytics, passkey (WebAuthn) sign-in
 - **Hardening:** Cloudflare Turnstile, per-IP/phone/account rate limits, CSP and security headers, load and stress tests before launch
-- **Workflow:** pull requests, CI with lint, type-check, 550+ tests and build, preview deployments before every release
+- **Workflow:** pull requests, CI with lint, type-check, 600+ tests and build, preview deployments before every release
 
 #### 📌 Other projects
 - **[amrualyan.com](https://amrualyan.com)**: my portfolio in English, Arabic and Hebrew, with an AI twin that answers questions about me from approved facts only (RAG: bge-m3 embeddings in Cloudflare Vectorize plus BM25, reciprocal rank fusion, Claude Haiku on Cloudflare Workers; evaluated on 69 test questions and red-teamed with 86 attacks)
